@@ -1,2 +1,2 @@
-Project Live Link
+## Project Live Link
 https://studyplannerdashboard.netlify.app/
